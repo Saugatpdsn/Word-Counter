@@ -1,0 +1,2 @@
+"# Word-Counter"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/Saugatpdsn/Word-Counter.gitgit push -u origin main
+"# Word-Counter"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/Saugatpdsn/Word-Counter.gitgit push -u origin main
